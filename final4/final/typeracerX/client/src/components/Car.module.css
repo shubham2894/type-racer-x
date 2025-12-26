@@ -1,0 +1,28 @@
+
+
+/* Adjust lanes */
+.car:nth-child(1) {
+  bottom: 30px; /* Player car */
+}
+
+.car:nth-child(2) {
+  bottom: 90px; /* Opponent car */
+}
+
+
+.car {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  font-size: 2rem; /* For emoji fallback */
+  transition: left 0.1s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carImage {
+  width: 100px;
+  height: 100px;
+  object-fit: contain; /* Ensure the image fits within the container */
+}

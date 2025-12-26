@@ -1,0 +1,89 @@
+.container {
+  max-width: 1200px;
+  margin: 32px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.container h2 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #343a40;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.balance {
+  text-align: center;
+  font-size: 18px;
+  color: #495057;
+  margin-bottom: 24px;
+}
+
+.balance span {
+  font-weight: bold;
+  color: #0077b6;
+}
+
+.rewards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+}
+
+.reward {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  width: 240px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.reward:hover {
+  transform: translateY(-4px);
+}
+
+.reward img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.cost {
+  margin: 8px 0;
+  color: #495057;
+  font-size: 16px;
+}
+
+.redeemed-text {
+  color: #0077b6;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.reward button {
+  width: 100%;
+  padding: 10px;
+  background: #0077b6;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.reward button:hover {
+  background: #005f8d;
+}
+
+.reward button:disabled {
+  background: #ced4da;
+  cursor: not-allowed;
+}

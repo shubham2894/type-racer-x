@@ -1,0 +1,48 @@
+.resultsContainer {
+  max-width: 720px;
+  margin: 48px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  animation: w3-animate-opacity 0.5s;
+}
+
+.resultsContainer h1 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #343a40;
+  margin-bottom: 16px;
+}
+
+.resultsContainer p {
+  margin: 12px 0;
+  font-size: 16px;
+  color: #495057;
+}
+
+.resultsContainer p strong {
+  color: #0077b6;
+}
+
+.restartButton {
+  margin-top: 24px;
+  padding: 12px 32px;
+  background: #0077b6;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s ease;
+}
+
+.restartButton:hover {
+  background: #005f8d;
+}
+
+@keyframes w3-animate-opacity {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

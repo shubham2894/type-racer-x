@@ -1,0 +1,63 @@
+.home {
+  padding: 32px;
+  background: #f1f3f5;
+  min-height: 100vh;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.tab {
+  padding: 12px 24px;
+  background: #fff;
+  color: #495057;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.tab:hover {
+  background: #e9ecef;
+}
+
+.tab.active {
+  background: #0077b6;
+  color: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.tab-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  animation: w3-animate-opacity 0.5s;
+}
+
+.tab-content p {
+  font-size: 16px;
+  color: #495057;
+}
+
+.tab-content a {
+  color: #0077b6;
+  text-decoration: none;
+}
+
+.tab-content a:hover {
+  color: #ff6f61;
+}
+
+@keyframes w3-animate-opacity {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
