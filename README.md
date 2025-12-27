@@ -41,8 +41,7 @@ Built as a full-stack project, TypeRacerX combines modern web technologies with 
 - React.js
 - HTML5
 - CSS3
-- JavaScript (ES6+)
-- Redux (state management)
+- JavaScript 
 - Socket.IO (client)
 
 ### Backend
@@ -54,9 +53,7 @@ Built as a full-stack project, TypeRacerX combines modern web technologies with 
 
 ### Authentication & Security
 - Google OAuth 2.0
-- JWT
-- bcrypt.js
-- HTTPS & CORS
+
 
 ---
 
