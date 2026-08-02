@@ -2,7 +2,7 @@
 
 **TypeRacerX** is a competitive, real-time typing web application designed to improve typing speed and accuracy through **gamification**, **multiplayer duels**, and **global leaderboards**.
 
-Built as a full-stack project, TypeRacerX combines modern web technologies with real-time communication to make typing practice engaging, competitive, and rewarding.
+Built as a full-stack project, TypeRacerX combines modern web technologies with real-time communication to make typing practice  competitive, engaging and rewarding.
 
 ---
 
